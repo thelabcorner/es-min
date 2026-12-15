@@ -1,0 +1,91 @@
+{
+  "repo": "es-min",
+  "title": "ESMIN",
+  "subtitle": "Less source. Same semantics.",
+  "description": "A sparse source form contracts into a dense, ordered output without losing its core marks.",
+  "versions": {
+    "sieve": "15ce4ab6d9b5021e63f156a1c1683f36158a179f",
+    "phasor": "00c45d604b15c9178000f2b9d264e4b5a2deba2d"
+  },
+  "viewBox": [
+    0,
+    0,
+    1200,
+    400
+  ],
+  "duration": 8000,
+  "fps": 16,
+  "svgSha256": "dc4996cc7ccc7ce86478c96cc28b4702adefefcca329a2fe687a2e768276524a",
+  "stillSha256": "500d198990a4df26683ca7a90c255141c2d76bf866b871bf68d16ee0baac94c4",
+  "sieveReport": {
+    "strategy": "hybrid",
+    "objective": "playback",
+    "width": 216,
+    "height": 156,
+    "columns": 216,
+    "rows": 156,
+    "cells": 33696,
+    "intervals": 128,
+    "sampleCount": 4346784,
+    "durationMs": 8000,
+    "fps": 16,
+    "bytes": 1083795,
+    "staticCells": 25844,
+    "dynamicCells": 7852,
+    "changedCells": 30516,
+    "loopSeamCells": 0,
+    "cohorts": 2867,
+    "tracks": 185,
+    "paths": 186,
+    "geometryCopies": 38701,
+    "selectionScore": 1841555,
+    "candidateBytes": {
+      "cohorts": 1014739,
+      "intervals": 704899,
+      "dyadic": 1472108,
+      "hybrid": 1083795
+    },
+    "candidateMetrics": {
+      "cohorts": {
+        "bytes": 1014739,
+        "tracks": 2867,
+        "paths": 2868,
+        "geometryCopies": 7852,
+        "score": 12757971
+      },
+      "intervals": {
+        "bytes": 704899,
+        "tracks": 1023,
+        "paths": 1024,
+        "geometryCopies": 17526,
+        "score": 4895107,
+        "peakVisibleTracks": 233
+      },
+      "dyadic": {
+        "bytes": 1472108,
+        "tracks": 144,
+        "paths": 145,
+        "geometryCopies": 53561,
+        "score": 2061932,
+        "peakVisibleTracks": 6
+      },
+      "hybrid": {
+        "bytes": 1083795,
+        "tracks": 185,
+        "paths": 186,
+        "geometryCopies": 38701,
+        "score": 1841555,
+        "peakVisibleTracks": 28
+      }
+    },
+    "skippedCandidates": [
+      "frames"
+    ],
+    "skipReasons": {
+      "frames": "byte lower bound"
+    },
+    "frameError": "zero at sampled grid states",
+    "continuousError": "not certified"
+  },
+  "phasorReport": null
+}

@@ -31,6 +31,8 @@ import tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+# The Node CLI supplies its exact executable, including portable toolchains.
+NODE = os.environ.get("ESMIN_NODE") or "node"
 
 
 def read_utf8(path: Path) -> str:
@@ -51,7 +53,7 @@ def run_worker(config_path: Path, body: str, workdir: Path) -> tuple[bool, dict]
     out_file = workdir / "minify-out.json"
     src_file.write_text(body, encoding="utf-8")
     proc = subprocess.run(
-        ["node", str(worker), "--config", str(config_path),
+        [NODE, str(worker), "--config", str(config_path),
          "--in", str(src_file), "--out", str(out_file)],
         capture_output=True, text=True, timeout=300, encoding="utf-8",
     )
@@ -69,7 +71,7 @@ def node_check(body: str) -> tuple[bool, str]:
         fh.write(body)
         path = fh.name
     try:
-        proc = subprocess.run(["node", "--check", path],
+        proc = subprocess.run([NODE, "--check", path],
                               capture_output=True, text=True, encoding="utf-8")
         return proc.returncode == 0, (proc.stderr or "")[:400]
     finally:

@@ -13,7 +13,7 @@ const pythonCandidates = process.platform === "win32"
 let last = null;
 for (const python of pythonCandidates) {
   const args = python === "py" ? ["-3", script, ...process.argv.slice(2)] : [script, ...process.argv.slice(2)];
-  const result = spawnSync(python, args, { stdio: "inherit" });
+  const result = spawnSync(python, args, { stdio: "inherit", env: { ...process.env, ESMIN_NODE: process.execPath } });
   if (result.error && result.error.code === "ENOENT") {
     last = result.error;
     continue;

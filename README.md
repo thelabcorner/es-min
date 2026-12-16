@@ -319,3 +319,7 @@ Built on UglifyJS 3.19.3 and Adobe ExtendScript engine behavior measured through
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE).
+
+## Portable Node toolchains
+
+The CLI forwards its exact Node executable to the Python worker. Direct Python invocation may set ESMIN_NODE to an absolute Node path; otherwise the existing PATH lookup is used.

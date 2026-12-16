@@ -1,19 +1,20 @@
 {
   "name": "es-min",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "ESMIN — UglifyJS-based, Illustrator-verified ExtendScript minification pipeline for .jsx/.jsxinc bundles, with Adobe directive preservation, include resolution, E4X risk handling, and switch-case parser repair.",
   "type": "module",
   "bin": {
     "esmin": "bin/esmin.mjs"
   },
   "scripts": {
-    "test": "node tests/run-static-tests.mjs",
+    "test": "node tests/run-static-tests.mjs && npm run test:portable-node",
     "minify": "node bin/esmin.mjs",
     "fixture:conservative": "python scripts/test_extendscript_minification.py --input fixtures --config configs/conservative.json --output reports/final-conservative",
     "fuzz:generate": "node scripts/fuzz-generate.mjs --count 60 --seed 42 --out reports/fuzz",
     "fuzz:conservative": "python scripts/test_extendscript_minification.py --input reports/fuzz --config configs/conservative.json --output reports/run-fuzz-conservative",
     "live-verify": "npm run fixture:conservative && npm run fuzz:generate && npm run fuzz:conservative",
-    "report": "python scripts/report-generator.py --output references/COMPATIBILITY_REPORT.md --results reports/final-conservative/results.jsonl reports/matrix-output/results.jsonl reports/matrix-mangle3/results.jsonl reports/matrix-compress2/results.jsonl"
+    "report": "python scripts/report-generator.py --output references/COMPATIBILITY_REPORT.md --results reports/final-conservative/results.jsonl reports/matrix-output/results.jsonl reports/matrix-mangle3/results.jsonl reports/matrix-compress2/results.jsonl",
+    "test:portable-node": "node tests/portable-node.test.mjs"
   },
   "files": [
     "bin/",

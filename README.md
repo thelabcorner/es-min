@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme-hero/hero-still.svg">
-  <img src="assets/readme-hero/hero.svg" alt="ESMIN. Less source. Same semantics. A sparse source form contracts into a dense, ordered output without losing its core marks." width="100%">
+  <img src="assets/readme-hero/hero.svg" alt="ESMIN. Less source. Same semantics. Whitespace and a comment are removed from a concrete source specimen. The input and minified forms describe the same rendered artwork; the artwork never morphs." width="100%">
 </picture>
 
 ExtendScript Minification for Adobe ExtendScript (ES3)

@@ -2,7 +2,7 @@
   "repo": "es-min",
   "title": "ESMIN",
   "subtitle": "Less source. Same semantics.",
-  "description": "A sparse source form contracts into a dense, ordered output without losing its core marks.",
+  "description": "Whitespace and a comment are removed from a concrete source specimen. The input and minified forms describe the same rendered artwork; the artwork never morphs.",
   "versions": {
     "sieve": "15ce4ab6d9b5021e63f156a1c1683f36158a179f",
     "phasor": "00c45d604b15c9178000f2b9d264e4b5a2deba2d"
@@ -13,79 +13,138 @@
     1200,
     400
   ],
-  "duration": 8000,
+  "duration": 10000,
   "fps": 16,
-  "svgSha256": "dc4996cc7ccc7ce86478c96cc28b4702adefefcca329a2fe687a2e768276524a",
-  "stillSha256": "500d198990a4df26683ca7a90c255141c2d76bf866b871bf68d16ee0baac94c4",
+  "svgSha256": "79db787f35f9dfc16b0a0bdaafd8867c01e23d73243bcb563095518fc1aa83cd",
+  "stillSha256": "35aea6736b790e82c093d87a5865990d339ed62b12ff65c444bbe9fe60d646a1",
   "sieveReport": {
-    "strategy": "hybrid",
+    "strategy": "static",
     "objective": "playback",
-    "width": 216,
-    "height": 156,
-    "columns": 216,
-    "rows": 156,
-    "cells": 33696,
-    "intervals": 128,
-    "sampleCount": 4346784,
-    "durationMs": 8000,
+    "width": 320,
+    "height": 224,
+    "columns": 320,
+    "rows": 224,
+    "cells": 71680,
+    "intervals": 160,
+    "sampleCount": 11540480,
+    "durationMs": 10000,
     "fps": 16,
-    "bytes": 1083795,
-    "staticCells": 25844,
-    "dynamicCells": 7852,
-    "changedCells": 30516,
+    "bytes": 165138,
+    "staticCells": 71680,
+    "dynamicCells": 0,
+    "changedCells": 0,
     "loopSeamCells": 0,
-    "cohorts": 2867,
-    "tracks": 185,
-    "paths": 186,
-    "geometryCopies": 38701,
-    "selectionScore": 1841555,
-    "candidateBytes": {
-      "cohorts": 1014739,
-      "intervals": 704899,
-      "dyadic": 1472108,
-      "hybrid": 1083795
-    },
-    "candidateMetrics": {
-      "cohorts": {
-        "bytes": 1014739,
-        "tracks": 2867,
-        "paths": 2868,
-        "geometryCopies": 7852,
-        "score": 12757971
-      },
-      "intervals": {
-        "bytes": 704899,
-        "tracks": 1023,
-        "paths": 1024,
-        "geometryCopies": 17526,
-        "score": 4895107,
-        "peakVisibleTracks": 233
-      },
-      "dyadic": {
-        "bytes": 1472108,
-        "tracks": 144,
-        "paths": 145,
-        "geometryCopies": 53561,
-        "score": 2061932,
-        "peakVisibleTracks": 6
-      },
-      "hybrid": {
-        "bytes": 1083795,
-        "tracks": 185,
-        "paths": 186,
-        "geometryCopies": 38701,
-        "score": 1841555,
-        "peakVisibleTracks": 28
-      }
-    },
-    "skippedCandidates": [
-      "frames"
-    ],
-    "skipReasons": {
-      "frames": "byte lower bound"
-    },
+    "cohorts": 0,
+    "tracks": 0,
+    "paths": 1,
+    "geometryCopies": 0,
+    "selectionScore": 165138,
+    "candidateBytes": {},
+    "candidateMetrics": {},
+    "skippedCandidates": [],
+    "skipReasons": {},
     "frameError": "zero at sampled grid states",
     "continuousError": "not certified"
   },
-  "phasorReport": null
+  "phasorReport": {
+    "status": "exact",
+    "guarantee": "structural-under-preconditions-not-browser-certified",
+    "effects": [
+      {
+        "target": "story-motion-1",
+        "property": "cx",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-1",
+        "property": "cy",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-1",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "cx",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "cy",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-3",
+        "property": "width",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-4",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      }
+    ],
+    "bytes": 2507
+  },
+  "design": {
+    "revision": 4,
+    "language": "NCM Illustrator-inspired semantic workflow",
+    "conceptualNotProtocolTrace": true,
+    "semanticDescription": "Whitespace and a comment are removed from a concrete source specimen. The input and minified forms describe the same rendered artwork; the artwork never morphs.",
+    "artboard": [
+      320,
+      224
+    ],
+    "visibleText": "title and subtitle only",
+    "timeline": {
+      "in": [
+        0.05,
+        0.18
+      ],
+      "out": [
+        0.49,
+        0.62
+      ],
+      "event": [
+        0.18,
+        0.48
+      ],
+      "result": [
+        0.49,
+        0.82
+      ]
+    },
+    "proof": {
+      "source": "var p = [[-85,51],[-34,51],[0,17],[34,51],[85,51],[85,0],[34,0],[0,-34],[-34,0],[-85,0]];\n// design vertices\nvar a = doc.pathItems.add();\na.setEntirePath(p);\na.closed = true;",
+      "compact": "var p=[[-85,51],[-34,51],[0,17],[34,51],[85,51],[85,0],[34,0],[0,-34],[-34,0],[-85,0]];var a=doc.pathItems.add();a.setEntirePath(p);a.closed=true;",
+      "sourceBytes": 174,
+      "compactBytes": 146,
+      "invariant": "artwork geometry is constant"
+    },
+    "stillPhase": 0.525,
+    "cellPitch": 1
+  }
 }
